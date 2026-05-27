@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falaman_taf - Propulsez votre carrière au Gabon</title>
+    
+    <!-- Police Moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0f1c12;       /* Vert forêt très profond */
+            --gabon-green: #1e4620;  /* Vert équatorial pour les prix et les badges */
+            --accent: #e5a93b;       /* Or solaire inspiré de la lumière du fleuve */
+            --text-dark: #2d3748;
+            --bg-overlay: rgba(15, 28, 18, 0.75); /* Voile pour lire le texte par-dessus l'image */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            /* Utilise bien ton image renommée gabon-fond.png */
+            background: linear-gradient(var(--bg-overlay), var(--bg-overlay)), url('gabon-fond.png') no-repeat center center fixed;
+            background-size: cover;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* --- EN-TÊTE (HERO SECTION) --- */
+        header {
+            color: #ffffff;
+            padding: 100px 20px 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* --- BARRE DE NAVIGATION DU LOGO --- */
+        .top-navbar {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 10;
+        }
+
+        .site-logo {
+            height: 60px; /* Aligne la taille du logo pour que ce soit propre */
+            width: auto;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            
+            /* Effet dégradé Vert, Jaune, Bleu du Gabon */
+            background: linear-gradient(to right, #31a650, #fcd116, #005ea6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+        }
+
+        header h1 span {
+            color: var(--accent);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #e2e8f0;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            font-weight: 300;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--primary);
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            box-shadow: 0 10px 25px rgba(229, 169, 59, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            background-color: #f1b952;
+            box-shadow: 0 15px 30px rgba(229, 169, 59, 0.6);
+        }
+
+        /* --- SECTION FORMULES --- */
+        .pricing-section {
+            padding: 40px 20px 100px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .pricing-section h2 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+        }
+
+        .pricing-section > p {
+            color: #cbd5e1;
+            margin-bottom: 50px;
+        }
+
+        .grid-pricing {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            background: rgba(255, 255, 255, 0.96);
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid #e2e8f0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s;
+            color: var(--text-dark);
+        }
+
+        .price-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--gabon-green);
+            color: #ffffff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .price-card.featured {
+            border: 3px solid var(--accent);
+            box-shadow: 0 20px 45px rgba(229, 169, 59, 0.15);
+        }
+
+        .price-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--gabon-green);
+            margin-bottom: 25px;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-dark);
+            font-weight: 400;
+        }
+
+        .features-list {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 35px;
+        }
+
+        .features-list li {
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+            color: #4a5568;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .features-list li i {
+            color: #2bc48a;
+        }
+
+        .select-btn {
+            display: block;
+            background-color: #edf2f7;
+            color: var(--primary);
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: all 0.2s;
+            border: 1px solid #e2e8f0;
+        }
+
+        .price-card.featured .select-btn {
+            background-color: var(--gabon-green);
+            color: #ffffff;
+            border: none;
+        }
+
+        .select-btn:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            border-color: var(--accent);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: rgba(15, 28, 18, 0.95);
+            color: #a0aec0;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .grid-pricing { grid-template-columns: 1fr; }
+            .slider-container { min-height: 160px; }
+            .top-navbar { position: relative; top: 15px; left: 0; text-align: center; } /* Centre le logo sur mobile */
+        }
+
+        /* --- STYLES DU SLIDER D'ACCROCHE --- */
+        .slider-container {
+            position: relative;
+            min-height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .slide {
+            position: absolute;
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.6s ease-in-out;
+            width: 100%;
+            max-width: 850px;
+        }
+
+        .slide.active {
+            position: relative;
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LOGO EN HAUT À GAUCHE -->
+    <div class="top-navbar">
+        <img src="logo.png" alt="Logo Skata Propre" class="site-logo">
+    </div>
+
+    <!-- EN-TÊTE PRINCIPAL -->
+    <header>
+        <div class="brand-name">Falaman_taf</div>
+        <div class="slider-container">
+            <!-- Phrase 1 -->
+            <div class="slide active">
+                <h1>Au Gabon, plus de <span>80% des CV sont rejetés</span> dès les premières secondes à cause d'une mauvaise mise en page.</h1>
+            </div>
+            <!-- Phrase 2 -->
+            <div class="slide">
+                <h1>Face à la forte concurrence pour l'emploi à l'échelle nationale, un design de <span>CV classique vous rend invisible</span>.</h1>
+            </div>
+            <!-- Phrase 3 -->
+            <div class="slide">
+                <h1>Un recruteur gabonais passe en moyenne <span>6 secondes à trier un CV</span> avant de décider s'il le rejette ou le garde.</h1>
+            </div>
+        </div>
+        
+        <p>Ne laissez plus un design amateur gâcher vos compétences. Obtenez un modèle premium, ultra-professionnel et imposez votre profil auprès des entreprises partout au Gabon.</p>
+        <a href="#offres" class="cta-btn">Trouver mon taf de là à là</a>
+    </header>
+
+    <!-- SECTION DES OFFRES -->
+    <section class="pricing-section" id="offres">
+        <h2>Choisissez votre formule Falaman</h2>
+        <p>Des tarifs simples et adaptés pour propulser votre recherche de stage ou d'emploi.</p>
+
+        <div class="grid-pricing">
+
+            <!-- FORMULE START -->
+            <div class="price-card">
+                <div>
+                    <h3>Formule Start</h3>
+                    <div class="price">1 500 <span>FCFA</span></div>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> 1 Modèle de CV moderne</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Format PDF Haute Qualité</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Prêt pour impression papier</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Idéal pour les demandes de stage</li>
+                    </ul>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdX3iMhHq9vN0up2PEOhaj6uSX2PiM66OopG4MrDPZl47hSyw/viewform?usp=dialog" target="_blank" class="select-btn">Choisir Start</a>
+            </div>
+
+            <!-- FORMULE PREMIUM -->
+            <div class="price-card featured">
+                <div class="badge">Recommandé</div>
+                <div>
+                    <h3>Formule Premium</h3>
+                    <div class="price">3 500 <span>FCFA</span></div>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> Design bicolore Premium</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Format PDF Haute Qualité</li>
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Bonus :</strong> Liste exclusive des entreprises qui recrutent au Gabon par secteur</li>
+                    </ul>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdX3iMhHq9vN0up2PEOhaj6uSX2PiM66OopG4MrDPZl47hSyw/viewform?usp=dialog" target="_blank" class="select-btn">Choisir Premium</a>
+            </div>
+
+            <!-- FORMULE ELITE TECH -->
+            <div class="price-card">
+                <div>
+                    <h3>Formule Élite Tech</h3>
+                    <div class="price">10 000 <span>FCFA</span></div>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> Votre CV sous forme de <strong>Site Web (HTML)</strong></li>
+                        <li><i class="fa-solid fa-circle-check"></i> Hébergement en ligne inclus</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Fichier PDF classique inclus</li>
+                        <li><i class="fa-solid fa-circle-check"></i> <strong>Bonus :</strong> Envoi automatique de votre dossier aux RH partenaires</li>
+                    </ul>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdX3iMhHq9vN0up2PEOhaj6uSX2PiM66OopG4MrDPZl47hSyw/viewform?usp=dialog" target="_blank" class="select-btn">Choisir Élite</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Falaman_taf. Conçu pour les professionnels ambitieux au Gabon. Tous droits réservés.</p>
+    </footer>
+
+</body>
+<!-- SCRIPT DU CARROUSEL AUTOMATIQUE -->
+<script>
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    function nextSlide() {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (currentSlide + 1) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }
+
+    setInterval(nextSlide, 9000);
+</script>
+</html>
